@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Lok Pragati Dal — Together for a Progressive India 🇮🇳</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="font-inter text-gray-800 bg-gradient-to-br from-white via-gray-50 to-gray-100 relative overflow-x-hidden">
+
+  <!-- Background India Map -->
+  <div id="map-bg" class="fixed top-0 right-0 opacity-[0.08] pointer-events-none z-0"></div>
+
+  <!-- HEADER -->
+  <header class="fixed top-0 w-full z-50 transition-all duration-500">
+    <nav id="topnav" class="backdrop-blur-md bg-white/70 shadow-sm border-b border-gray-200">
+      <div class="max-w-7xl mx-auto flex items-center justify-between h-16 px-4 sm:px-8">
+        <div>
+          <h1 class="text-xl md:text-2xl font-extrabold text-saffron">Lok Pragati Dal</h1>
+          <p class="text-xs text-gray-600 font-noto">लोक प्रगति दल</p>
+        </div>
+        <ul class="hidden md:flex space-x-6 font-medium">
+          <li><a href="#home" class="hover:text-saffron">Home</a></li>
+          <li><a href="#about" class="hover:text-saffron">About</a></li>
+          <li><a href="#vision" class="hover:text-saffron">Vision</a></li>
+          <li><a href="#news" class="hover:text-saffron">News</a></li>
+          <li><a href="#eligibility" class="hover:text-saffron">Eligibility</a></li>
+          <li><a href="#join" class="hover:text-saffron">Join</a></li>
+          <li><a href="#contact" class="hover:text-saffron">Contact</a></li>
+        </ul>
+        <button class="md:hidden p-2 border rounded-lg" id="mobile-toggle">☰</button>
+      </div>
+
+      <!-- mobile menu -->
+      <div id="mobile-menu" class="hidden flex flex-col bg-white/80 backdrop-blur-md md:hidden px-6 pb-4 text-center border-t">
+        <a href="#home" class="py-2">Home</a>
+        <a href="#about" class="py-2">About</a>
+        <a href="#vision" class="py-2">Vision</a>
+        <a href="#news" class="py-2">News</a>
+        <a href="#eligibility" class="py-2">Eligibility</a>
+        <a href="#join" class="py-2">Join</a>
+        <a href="#contact" class="py-2">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="relative z-10">
+    <!-- India Map Background -->
+    <div id="map-bg"></div>
+
+
+    <!-- HERO -->
+    <section id="home" class="pt-24 md:pt-32 min-h-screen flex items-center justify-center bg-gradient-to-br from-white via-gray-50 to-green/5 overflow-hidden">
+      <div class="max-w-6xl mx-auto px-6 lg:px-10 grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <h1 class="text-5xl md:text-6xl font-extrabold text-gray-900 mb-4 leading-tight" id="hero-title">
+            Lok Pragati Dal
+          </h1>
+          <p id="hero-title-hindi" class="font-noto text-2xl text-gray-700 mb-4">लोक प्रगति दल</p>
+          <p id="hero-slogan" class="text-lg md:text-xl text-gray-600 leading-relaxed mb-6">
+            “For the People, By the People, Towards Progress.” <br>
+            A national movement committed to social justice, equality, and inclusive development across India.
+          </p>
+
+          <div id="hero-buttons" class="flex gap-4">
+            <a href="#join" class="btn-primary px-6 py-3 rounded-lg text-white font-semibold shadow-lg hover:scale-105 transition">Join the Movement</a>
+            <a href="#about" class="btn-outline px-6 py-3 rounded-lg font-semibold">Learn More</a>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="glass-card p-8 rounded-2xl shadow-xl backdrop-blur-md">
+            <h3 class="text-2xl font-semibold text-saffron mb-2">Our Core Commitment</h3>
+            <p class="text-gray-700 mb-4">
+              Lok Pragati Dal believes in bringing citizens together to create a future built on equality, transparency, and opportunity. We are not just a party — we are a people’s promise.
+            </p>
+            <ul class="space-y-2 text-gray-600">
+              <li>🌱 Sustainable & inclusive growth</li>
+              <li>🎓 Equal access to education</li>
+              <li>💼 Empowerment through employment</li>
+              <li>⚖️ Transparency and justice in governance</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div id="map-bg" style="position:absolute;top:80px;right:80px;width:500px;height:500px;opacity:0.08;z-index:-1;"></div>
+
+
+    <!-- ABOUT -->
+    <section id="about" class="py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+        <h2 class="text-4xl font-bold mb-6 text-saffron">About Lok Pragati Dal</h2>
+        <p class="max-w-3xl mx-auto text-gray-600 mb-10">
+          Lok Pragati Dal emerged as a collective of thinkers, farmers, workers, educators, and youth leaders who share a common dream — an India where progress belongs to every citizen, not just a few. 
+          Our mission is to bridge the gap between governance and people, building trust through integrity and results.
+        </p>
+
+        <div class="grid md:grid-cols-3 gap-10">
+          <div class="p-6 rounded-xl glass hover:scale-105 transition shadow">
+            <h3 class="text-xl font-semibold text-green mb-3">Inclusive Democracy</h3>
+            <p class="text-gray-700">Every Indian voice matters. We ensure participation at every level — from village panchayats to national decision-making.</p>
+          </div>
+          <div class="p-6 rounded-xl glass hover:scale-105 transition shadow">
+            <h3 class="text-xl font-semibold text-saffron mb-3">Empowered Youth</h3>
+            <p class="text-gray-700">Youth are the architects of tomorrow. We encourage young citizens to take active roles in governance and innovation.</p>
+          </div>
+          <div class="p-6 rounded-xl glass hover:scale-105 transition shadow">
+            <h3 class="text-xl font-semibold text-blue-800 mb-3">Transparent Governance</h3>
+            <p class="text-gray-700">Public service must be accountable. Our policies are rooted in openness, data transparency, and people-first decision-making.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISION -->
+    <section id="vision" class="py-24 bg-gradient-to-br from-saffron/10 via-white to-green/10">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-4xl font-bold text-gray-900 mb-4">Our Vision for a Progressive India</h2>
+          <p class="text-gray-600 max-w-3xl mx-auto">
+            Lok Pragati Dal envisions an India that leads with compassion, innovation, and equality — where progress is not limited to statistics but is visible in the quality of every citizen’s life.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12">
+          <div class="bg-white/80 p-8 rounded-xl shadow-md border border-gray-100">
+            <h3 class="text-2xl font-semibold mb-4 text-saffron">Economic Empowerment</h3>
+            <p class="text-gray-700">
+              We aim to strengthen local economies, empower small businesses, and promote sustainable industries. Farmers, artisans, and startups form the backbone of India’s economy — our policies will put them first.
+            </p>
+          </div>
+
+          <div class="bg-white/80 p-8 rounded-xl shadow-md border border-gray-100">
+            <h3 class="text-2xl font-semibold mb-4 text-green">Social Harmony</h3>
+            <p class="text-gray-700">
+              Diversity is India’s strength. Lok Pragati Dal works to eliminate social barriers, ensuring harmony and equality across communities, castes, and regions.
+            </p>
+          </div>
+
+          <div class="bg-white/80 p-8 rounded-xl shadow-md border border-gray-100">
+            <h3 class="text-2xl font-semibold mb-4 text-blue-800">Innovation & Education</h3>
+            <p class="text-gray-700">
+              Education must evolve with time. We support research-driven learning, digital literacy, and access to education for all — rural and urban alike.
+            </p>
+          </div>
+
+          <div class="bg-white/80 p-8 rounded-xl shadow-md border border-gray-100">
+            <h3 class="text-2xl font-semibold mb-4 text-gray-900">Green Future</h3>
+            <p class="text-gray-700">
+              A cleaner India is a stronger India. From renewable energy to afforestation, Lok Pragati Dal is committed to sustainable policies for the next generation.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWS -->
+    <section id="news" class="py-24 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+        <h2 class="text-4xl font-bold mb-6 text-saffron">Latest News & Updates</h2>
+        <p class="text-gray-600 mb-12">Stay informed with our campaigns, initiatives, and community stories from across India.</p>
+
+        <div id="news-list" class="grid md:grid-cols-3 gap-8">
+          <article class="card hover-lift">
+            <div class="card-media saffron-bg text-white text-5xl flex items-center justify-center">📢</div>
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-2">Lok Pragati Dal Foundation</h3>
+              <p class="text-gray-600 mb-3">Announcing the official launch of Lok Pragati Dal — a movement redefining participatory politics and development for every Indian.</p>
+              <time class="text-sm text-gray-500 block mb-2">March 2025</time>
+              <a href="#" class="text-saffron font-medium hover:underline">Read More →</a>
+            </div>
+          </article>
+
+          <article class="card hover-lift">
+            <div class="card-media green-bg text-white text-5xl flex items-center justify-center">🤝</div>
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-2">Youth Connect Program</h3>
+              <p class="text-gray-600 mb-3">Empowering youth leaders through policy discussions and innovation hackathons — a step toward a future-led India.</p>
+              <time class="text-sm text-gray-500 block mb-2">April 2025</time>
+              <a href="#" class="text-saffron font-medium hover:underline">Read More →</a>
+            </div>
+          </article>
+
+          <article class="card hover-lift">
+            <div class="card-media saffron-green text-white text-5xl flex items-center justify-center">🌾</div>
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-2">Farmer Development Scheme</h3>
+              <p class="text-gray-600 mb-3">Our upcoming plan supports small-scale farmers with digital platforms, fair trade, and rural technology adoption.</p>
+              <time class="text-sm text-gray-500 block mb-2">May 2025</time>
+              <a href="#" class="text-saffron font-medium hover:underline">Read More →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+        <!-- WHY THIS PARTY -->
+    <section id="purpose" class="py-24 bg-gradient-to-br from-green/5 via-white to-saffron/10">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+        <h2 class="text-4xl font-bold mb-6 text-gray-900">Why Lok Pragati Dal?</h2>
+        <p class="max-w-4xl mx-auto text-gray-600 mb-12">
+          India’s democracy deserves a people-driven transformation — not another party built on power, but a movement built on purpose.
+          Lok Pragati Dal was founded to restore faith in public leadership and reconnect governance with the common citizen.
+        </p>
+
+        <div class="grid md:grid-cols-3 gap-10 text-left">
+          <div class="p-6 rounded-xl glass hover-lift">
+            <div class="text-4xl mb-4 text-saffron">🤝</div>
+            <h3 class="text-xl font-semibold mb-2">People Before Politics</h3>
+            <p class="text-gray-700">
+              Every decision in Lok Pragati Dal begins with citizens’ needs — not political gain. We aim to create a
+              culture where policy serves the people first.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-xl glass hover-lift">
+            <div class="text-4xl mb-4 text-green">⚖️</div>
+            <h3 class="text-xl font-semibold mb-2">Justice Without Discrimination</h3>
+            <p class="text-gray-700">
+              Equality under law, dignity for all, and opportunity without barriers — these are not promises, they are
+              our non-negotiable principles.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-xl glass hover-lift">
+            <div class="text-4xl mb-4 text-blue-800">🌍</div>
+            <h3 class="text-xl font-semibold mb-2">Progress With Responsibility</h3>
+            <p class="text-gray-700">
+              True development must balance economy, ecology, and empathy. Our vision of growth respects both people and
+              planet.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-16 glass-card max-w-3xl mx-auto p-10 rounded-2xl shadow-xl">
+          <h3 class="text-2xl font-bold mb-4 text-gray-900">Our Motto</h3>
+          <p class="text-lg text-gray-700 italic">
+            “लोक के लिए, लोक द्वारा, लोक की प्रगति के लिए” — <br>
+            “For the People, By the People, Towards Progress.”
+          </p>
+          <p class="text-gray-600 mt-4">
+            Every citizen is a stakeholder in India’s growth. Lok Pragati Dal is not a party above people — it is the
+            people themselves, organized with integrity and driven by hope.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ELIGIBILITY CRITERIA -->
+    <section id="eligibility" class="py-24 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-4xl font-bold mb-4 text-saffron">Eligibility Criteria</h2>
+          <p class="max-w-3xl mx-auto text-gray-600">
+            Membership in Lok Pragati Dal is open to every responsible Indian citizen who believes in democracy,
+            equality, and service to the nation. We seek leaders of action — not privilege.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="elig-card p-6 rounded-xl glass hover-lift">
+            <div class="text-3xl mb-3">📜</div>
+            <h4 class="text-lg font-semibold">Respect for the Constitution</h4>
+            <p class="text-sm text-gray-600 mt-2">Members must uphold India’s Constitution and democratic values at all
+              times.</p>
+          </div>
+
+          <div class="elig-card p-6 rounded-xl glass hover-lift">
+            <div class="text-3xl mb-3">🎓</div>
+            <h4 class="text-lg font-semibold">Education</h4>
+            <p class="text-sm text-gray-600 mt-2">At least 12th-grade education recommended, or equivalent life
+              experience reflecting civic understanding.</p>
+          </div>
+
+          <div class="elig-card p-6 rounded-xl glass hover-lift">
+            <div class="text-3xl mb-3">🤝</div>
+            <h4 class="text-lg font-semibold">Secular Mindset</h4>
+            <p class="text-sm text-gray-600 mt-2">Respect for all religions, castes, and genders is mandatory for every
+              member.</p>
+          </div>
+
+          <div class="elig-card p-6 rounded-xl glass hover-lift">
+            <div class="text-3xl mb-3">⚖️</div>
+            <h4 class="text-lg font-semibold">Accountability</h4>
+            <p class="text-sm text-gray-600 mt-2">Members should lead by example, maintaining transparency in their
+              actions and commitments.</p>
+          </div>
+
+          <div class="elig-card p-6 rounded-xl glass hover-lift">
+            <div class="text-3xl mb-3">🛡️</div>
+            <h4 class="text-lg font-semibold">Clean Record</h4>
+            <p class="text-sm text-gray-600 mt-2">No record of criminal activity, corruption, or anti-national behavior.
+            </p>
+          </div>
+
+          <div class="elig-card p-6 rounded-xl glass hover-lift">
+            <div class="text-3xl mb-3">🌱</div>
+            <h4 class="text-lg font-semibold">Community Service</h4>
+            <p class="text-sm text-gray-600 mt-2">Active involvement in helping society or local development initiatives
+              preferred.</p>
+          </div>
+        </div>
+
+        <div class="text-center mt-16">
+          <a href="#join" class="btn-primary px-8 py-3 rounded-lg text-white text-lg shadow-lg">Apply for
+            Membership</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- OATH SECTION -->
+    <section id="oath" class="py-24 bg-gradient-to-br from-saffron/8 via-white to-green/8">
+      <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center">
+        <h2 class="text-4xl font-bold mb-6 text-gray-900">Take the Lok Pragati Oath</h2>
+        <p class="max-w-2xl mx-auto text-gray-600 mb-10">
+          Every member must take this pledge — to serve India selflessly, uphold justice, and defend democratic values.
+        </p>
+
+        <div class="glass-card p-10 rounded-xl shadow-xl">
+          <p class="text-lg text-gray-700 leading-relaxed mb-6">
+            “I solemnly pledge to serve the people of India with honesty and dedication. I will uphold the Constitution,
+            protect the rights of all citizens, and work towards equality, transparency, and national progress. My
+            loyalty lies only with the people and the nation.”
+          </p>
+
+          <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mt-6">
+            <label class="inline-flex items-center gap-3">
+              <input id="oath-checkbox" type="checkbox"
+                class="h-5 w-5 text-saffron focus:ring-saffron rounded" />
+              <span class="text-gray-700">I accept and take this oath</span>
+            </label>
+
+            <button id="take-oath" class="btn-primary px-8 py-2 rounded-md disabled:opacity-60" disabled>Take
+              Oath</button>
+          </div>
+
+          <p id="oath-confirm" class="mt-6 text-green-700 font-medium hidden">
+            Thank you for taking the Lok Pragati Oath 🇮🇳
+          </p>
+        </div>
+      </div>
+    </section>
+        <!-- JOIN THE MOVEMENT -->
+    <section id="join" class="py-24 bg-gradient-to-br from-green/5 via-white to-saffron/10">
+      <div class="max-w-5xl mx-auto px-6 lg:px-8">
+        <div class="text-center mb-10">
+          <h2 class="text-4xl font-bold text-gray-900">Join the Movement</h2>
+          <p class="mt-4 text-gray-600 max-w-3xl mx-auto">
+            Lok Pragati Dal is not just a political organization — it is a collective of citizens who believe that India’s
+            progress must be built on equality, justice, and opportunity for all. Join us and become part of a new
+            democratic chapter, where leadership begins with service.
+          </p>
+        </div>
+
+        <div class="glass-card p-10 rounded-2xl shadow-2xl">
+          <form id="join-form" class="space-y-6">
+            <div class="grid md:grid-cols-2 gap-6">
+              <div>
+                <label class="text-sm font-semibold text-gray-700">Full Name *</label>
+                <input id="full-name" name="full-name" type="text" required class="input">
+              </div>
+
+              <div>
+                <label class="text-sm font-semibold text-gray-700">Email *</label>
+                <input id="email" name="email" type="email" required class="input">
+              </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+              <div>
+                <label class="text-sm font-semibold text-gray-700">Phone Number *</label>
+                <input id="phone" name="phone" type="tel" required class="input" placeholder="+91 XXXXX XXXXX">
+              </div>
+
+              <div>
+                <label class="text-sm font-semibold text-gray-700">Education Level</label>
+                <select id="education" name="education" class="input">
+                  <option value="">Select Education</option>
+                  <option value="12th">Higher Secondary (12th)</option>
+                  <option value="Graduate">Graduate</option>
+                  <option value="Postgraduate">Postgraduate</option>
+                  <option value="Professional">Professional / Technical</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- State & District Dropdown -->
+            <div class="grid md:grid-cols-2 gap-6">
+              <div>
+                <label for="state" class="block text-sm font-semibold text-gray-700 mb-2">State *</label>
+                <select id="state" name="state" required class="input">
+                  <option value="">Select State</option>
+                </select>
+              </div>
+              <div>
+                <label for="district" class="block text-sm font-semibold text-gray-700 mb-2">District *</label>
+                <select id="district" name="district" required class="input">
+                  <option value="">Select District</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="text-sm font-semibold text-gray-700">Why do you want to join Lok Pragati Dal? *</label>
+              <textarea id="motivation" name="motivation" rows="4" required class="input"
+                placeholder="Share your motivation, vision, or community goals..."></textarea>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <input id="pledge" type="checkbox" class="h-5 w-5 text-saffron" required>
+              <label for="pledge" class="text-gray-700">
+                I pledge to uphold the values of Lok Pragati Dal, respect the Constitution of India, and act with honesty
+                and integrity.
+              </label>
+            </div>
+
+            <div class="text-center pt-4">
+              <button type="submit" class="btn-primary px-10 py-3 rounded-lg text-lg font-semibold shadow-lg">
+                Submit Application
+              </button>
+              <p id="join-msg" class="mt-4 text-sm text-gray-600 hidden">Submitting...</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT US -->
+    <section id="contact" class="py-24 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-6 lg:px-8">
+        <div class="text-center mb-10">
+          <h2 class="text-4xl font-bold text-gray-900">Contact Us</h2>
+          <p class="mt-4 text-gray-600 max-w-3xl mx-auto">
+            We welcome your feedback, collaboration, and participation. Whether you have suggestions, want to volunteer,
+            or partner with us — let’s connect for India’s progress.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-10">
+          <!-- Contact Form -->
+          <div class="glass-card p-8 rounded-2xl shadow-2xl">
+            <form id="contact-form" class="space-y-6">
+              <div>
+                <label class="text-sm font-semibold text-gray-700">Full Name *</label>
+                <input id="contact-name" type="text" required class="input">
+              </div>
+
+              <div>
+                <label class="text-sm font-semibold text-gray-700">Email *</label>
+                <input id="contact-email" type="email" required class="input">
+              </div>
+
+              <div>
+                <label class="text-sm font-semibold text-gray-700">Message *</label>
+                <textarea id="contact-message" rows="5" required class="input"
+                  placeholder="Write your message or suggestion..."></textarea>
+              </div>
+
+              <div class="text-center">
+                <button type="submit" class="btn-primary px-8 py-3 rounded-lg text-lg font-semibold shadow-lg">
+                  Send Message
+                </button>
+                <p id="contact-msg" class="mt-3 text-sm hidden text-gray-600">Message sent successfully.</p>
+              </div>
+            </form>
+          </div>
+
+          <!-- Contact Information -->
+          <div class="p-8 rounded-2xl bg-white shadow-xl border border-gray-100">
+            <h3 class="text-2xl font-bold mb-4 text-gray-900">Headquarters</h3>
+            <p class="text-gray-700 mb-6">
+              Lok Pragati Dal National Office <br>
+              New Delhi, India — 110001
+            </p>
+
+            <div class="space-y-4">
+              <div class="flex items-center gap-4">
+                <span class="text-2xl text-saffron">📞</span>
+                <p class="text-gray-700">+91-XXXXXXXXXX</p>
+              </div>
+              <div class="flex items-center gap-4">
+                <span class="text-2xl text-green">📧</span>
+                <p class="text-gray-700">info@lokpragatidal.in</p>
+              </div>
+              <div class="flex items-center gap-4">
+                <span class="text-2xl text-blue-700">📍</span>
+                <p class="text-gray-700">Across all Indian States and Union Territories</p>
+              </div>
+            </div>
+
+            <div class="mt-6">
+              <h4 class="text-lg font-semibold mb-3">Follow Us</h4>
+              <div class="flex gap-3">
+                <a href="#" class="px-3 py-2 rounded-lg bg-blue-50 text-blue-700 font-medium hover:shadow">Facebook</a>
+                <a href="#" class="px-3 py-2 rounded-lg bg-blue-50 text-blue-700 font-medium hover:shadow">X (Twitter)</a>
+                <a href="#" class="px-3 py-2 rounded-lg bg-blue-50 text-blue-700 font-medium hover:shadow">Instagram</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BACK TO TOP BUTTON -->
+    <button id="back-to-top"
+      class="fixed bottom-6 right-6 w-12 h-12 rounded-full bg-gradient-to-r from-saffron to-green text-white text-2xl font-bold shadow-lg hidden transition-transform transform hover:scale-110 z-50">
+      ↑
+    </button>
+    <!-- Decorative India Map -->
+<script src="mapdata.js"></script>
+<script src="countrymap.js"></script>
+<script>
+  // Render map inside #map-bg
+  window.addEventListener('load', function() {
+    simplemaps_countrymap.load(); // Initialize map
+    const map = document.getElementById('map');
+    if (map) {
+      const mapBg = document.getElementById('map-bg');
+      mapBg.appendChild(map);
+      map.style.width = '100%';
+      map.style.height = '100%';
+      map.style.position = 'absolute';
+      map.style.top = 0;
+      map.style.left = 0;
+      map.style.opacity = 0.1;
+      map.style.pointerEvents = 'none';
+    }
+  });
+</script>
+<script src="script.js"></script>
+
+    <!-- FOOTER -->
+    <footer class="py-12 bg-gradient-to-r from-saffron/10 via-white to-green/10 border-t border-white/30 text-center">
+      <div class="max-w-7xl mx-auto px-6">
+        <h3 class="font-extrabold text-xl text-gray-800 mb-3">Lok Pragati Dal — Together for a Progressive India 🇮🇳</h3>
+        <p class="text-sm text-gray-600 mb-4">
+          Lok Pragati Dal is a registered political movement working towards inclusive governance, equal opportunity,
+          and the modernization of India with compassion and accountability.
+        </p>
+        <p class="text-sm text-gray-500 mb-3">© 2025 Lok Pragati Dal. All Rights Reserved.</p>
+        <a href="#home" class="text-sm text-saffron hover:underline">Back to top ↑</a>
+      </div>
+    </footer>
+</main>
+<!-- India Map Integration -->
+<script src="mapdata.js"></script>
+<script src="countrymap.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
